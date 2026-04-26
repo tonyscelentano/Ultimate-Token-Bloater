@@ -1,0 +1,15 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Node (in case the user adds it)
+node_modules/
+dist/
+.env
+
+# Backup files (we want the skills to generate these, not necessarily commit them all)
+*.bak
+*.v*.bak
+
+# Gemini temp files
+.gemini/tmp/
